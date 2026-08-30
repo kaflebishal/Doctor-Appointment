@@ -5,8 +5,8 @@
 
 **A full-stack web app where patients book visits, doctors manage schedules and prescriptions, and admins oversee the system — all in one place.**
 
-[![Watch on YouTube](https://img.shields.io/badge/Watch_on-YouTube-red?logo=youtube)](https://youtu.be/L6cgb7I-Ap4)
-[![Live demo — Netlify](https://img.shields.io/badge/Live_demo-Netlify-00C7B7?logo=netlify)](https://dental-doctor-ujjal.netlify.app/)
+
+
 
 ---
 
@@ -79,7 +79,7 @@ Doctor-Appointment/          ← React app (run from here with npm start)
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Ujjalzaman/Doctor-Appointment.git
+git clone https://github.com/kaflebishal/Doctor-Appointment.git
 cd Doctor-Appointment
 ```
 
@@ -185,7 +185,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 Older setup steps are also shown in this video (database provider may differ; **this README uses Supabase**):
 
-[![YouTube](https://img.shields.io/badge/Watch_on-YouTube-red?logo=youtube)](https://youtu.be/L6cgb7I-Ap4)
+
 
 ---
 
